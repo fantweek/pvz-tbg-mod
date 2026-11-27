@@ -1,22 +1,22 @@
 <p align="center">
-  <img src="assets/banner.png" alt="PvZ TBG Mod" width="720">
+  <img src="PvZ-TBG-Mod-1.2.0-update/PvZ-TBG-Mod-1.2.0-update/assets/banner.png" alt="PvZ TBG Mod" width="720">
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/version-1.2.0-6fcf4a" alt="Version">
   <img src="https://img.shields.io/badge/game-Steam%201.2.0.1096%20(en)-6fcf4a" alt="Game version">
   <img src="https://img.shields.io/badge/platform-Windows-lightgrey" alt="Platform">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="License"></a>
+  <a href="PvZ-TBG-Mod-1.2.0-update/PvZ-TBG-Mod-1.2.0-update/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="License"></a>
 </p>
 
-<p align="center"><b>Русский</b> · <a href="README.en.md">English</a></p>
+<p align="center"><b>Русский</b> · <a href="PvZ-TBG-Mod-1.2.0-update/PvZ-TBG-Mod-1.2.0-update/README.en.md">English</a></p>
 
 # PvZ TBG Mod
 
 **Мод-меню для Plants vs. Zombies GOTY Edition (Steam).** Нажмите **Tab** прямо в игре — откроется окно, где можно подкрутить солнце, растения, зомби и волны,
 включить конвейер, выдать растения и достижения или пройти приключение на одной из готовых сложностей — от «Легко» до «Кошмара» — с процентом прохождения.
 
-**Скачать:** [download/PvZ-TBG-Mod-1.2.0.zip](download/PvZ-TBG-Mod-1.2.0.zip) · установка за три шага — [ниже](#установка)
+**Скачать:** [download/PvZ-TBG-Mod-1.2.0.zip](PvZ-TBG-Mod-1.2.0-update/PvZ-TBG-Mod-1.2.0-update/download/PvZ-TBG-Mod-1.2.0.zip) · установка за три шага — [ниже](#установка)
 
 > Неофициальный фанатский проект для **одиночной игры**. Не связан с PopCap / Electronic Arts. Файлов игры в репозитории нет — нужна ваша собственная копия.
 
@@ -38,7 +38,7 @@
 Множители (×4 зомби, ×1.5 скорости и т. д.) меняются кнопками **«−» и «+»** на выбранный шаг (0.5 по умолчанию), ползунком или **вводом числа с клавиатуры**; сумма солнца всегда кратна 25. Если интерфейс мелкий — вкладка **«Мод»**, масштаб 150–200%.
 
 Горячие клавиши: **Tab** — меню (клавишу можно сменить) · **F11** — во весь экран · **F6** — выдать солнце · **F7** — убить всех зомби · **F8** — скорость ×2.
-Все настройки применяются сразу и запоминаются между запусками. Подробное описание каждой функции: [docs/FEATURES.ru.md](docs/FEATURES.ru.md).
+Все настройки применяются сразу и запоминаются между запусками. Подробное описание каждой функции: [docs/FEATURES.ru.md](PvZ-TBG-Mod-1.2.0-update/PvZ-TBG-Mod-1.2.0-update/docs/FEATURES.ru.md).
 
 ### Сборки TBG
 
@@ -51,18 +51,18 @@
 ## Скриншоты
 
 <p align="center">
-  <img src="docs/screenshots/plants.png" width="49%" alt="Вкладка «Растения»">
-  <img src="docs/screenshots/plants-abilities.png" width="49%" alt="Растения: особые способности">
-  <img src="docs/screenshots/zombies.png" width="49%" alt="Вкладка «Зомби»">
-  <img src="docs/screenshots/level-conveyor.png" width="49%" alt="Вкладка «Уровень»: конвейер">
-  <img src="docs/screenshots/plants-types.png" width="49%" alt="Растения: таблица по типам">
-  <img src="docs/screenshots/zombies-types.png" width="49%" alt="Зомби: таблица по типам">
-  <img src="docs/screenshots/tools.png" width="49%" alt="Вкладка «Инструменты»">
-  <img src="docs/screenshots/builds.png" width="49%" alt="Вкладка «Сборки TBG»: сложности и прогресс">
-  <img src="docs/screenshots/builds-special.png" width="49%" alt="Вкладка «Сборки TBG»: особые сборки">
-  <img src="docs/screenshots/level.png" width="49%" alt="Вкладка «Уровень»: события и случайный бой">
-  <img src="docs/screenshots/freeze.png" width="49%" alt="Заморозка настроек сборкой">
-  <img src="docs/screenshots/mod.png" width="49%" alt="Вкладка «Мод»: масштаб и вид окна">
+  <img src="PvZ-TBG-Mod-1.2.0-update/PvZ-TBG-Mod-1.2.0-update/docs/screenshots/plants.png" width="49%" alt="Вкладка «Растения»">
+  <img src="PvZ-TBG-Mod-1.2.0-update/PvZ-TBG-Mod-1.2.0-update/docs/screenshots/plants-abilities.png" width="49%" alt="Растения: особые способности">
+  <img src="PvZ-TBG-Mod-1.2.0-update/PvZ-TBG-Mod-1.2.0-update/docs/screenshots/zombies.png" width="49%" alt="Вкладка «Зомби»">
+  <img src="PvZ-TBG-Mod-1.2.0-update/PvZ-TBG-Mod-1.2.0-update/docs/screenshots/level-conveyor.png" width="49%" alt="Вкладка «Уровень»: конвейер">
+  <img src="PvZ-TBG-Mod-1.2.0-update/PvZ-TBG-Mod-1.2.0-update/docs/screenshots/plants-types.png" width="49%" alt="Растения: таблица по типам">
+  <img src="PvZ-TBG-Mod-1.2.0-update/PvZ-TBG-Mod-1.2.0-update/docs/screenshots/zombies-types.png" width="49%" alt="Зомби: таблица по типам">
+  <img src="PvZ-TBG-Mod-1.2.0-update/PvZ-TBG-Mod-1.2.0-update/docs/screenshots/tools.png" width="49%" alt="Вкладка «Инструменты»">
+  <img src="PvZ-TBG-Mod-1.2.0-update/PvZ-TBG-Mod-1.2.0-update/docs/screenshots/builds.png" width="49%" alt="Вкладка «Сборки TBG»: сложности и прогресс">
+  <img src="PvZ-TBG-Mod-1.2.0-update/PvZ-TBG-Mod-1.2.0-update/docs/screenshots/builds-special.png" width="49%" alt="Вкладка «Сборки TBG»: особые сборки">
+  <img src="PvZ-TBG-Mod-1.2.0-update/PvZ-TBG-Mod-1.2.0-update/docs/screenshots/level.png" width="49%" alt="Вкладка «Уровень»: события и случайный бой">
+  <img src="PvZ-TBG-Mod-1.2.0-update/PvZ-TBG-Mod-1.2.0-update/docs/screenshots/freeze.png" width="49%" alt="Заморозка настроек сборкой">
+  <img src="PvZ-TBG-Mod-1.2.0-update/PvZ-TBG-Mod-1.2.0-update/docs/screenshots/mod.png" width="49%" alt="Вкладка «Мод»: масштаб и вид окна">
 </p>
 
 <sub>Снимки созданы кодом меню из этого репозитория на Linux (<code>python tools/screenshots/make_screenshots.py</code>): окно и расположение элементов те же, но шрифт DejaVu Sans, а в игре меню использует Segoe UI. Значения в полях — демонстрационные.</sub>
@@ -71,7 +71,7 @@
 
 Нужна **Steam-версия Plants vs. Zombies GOTY 1.2.0.1096 (английская)**. На другой версии мод сам не включится и ничего не сломает.
 
-1. Скачайте [download/PvZ-TBG-Mod-1.2.0.zip](download/PvZ-TBG-Mod-1.2.0.zip) (на странице файла — кнопка **Download raw file**), распакуйте и положите `pvzmod.dll` и `PvZModLauncher.exe`
+1. Скачайте [download/PvZ-TBG-Mod-1.2.0.zip](PvZ-TBG-Mod-1.2.0-update/PvZ-TBG-Mod-1.2.0-update/download/PvZ-TBG-Mod-1.2.0.zip) (на странице файла — кнопка **Download raw file**), распакуйте и положите `pvzmod.dll` и `PvZModLauncher.exe`
    в папку игры, рядом с `PlantsVsZombies.exe` (Steam → игра → Управление → Просмотреть локальные файлы).
 2. В Steam: правый клик по игре → Свойства → Общие → Параметры запуска:
    ```
@@ -79,7 +79,7 @@
    ```
 3. Запустите игру обычной кнопкой **«Играть»** и нажмите **Tab**.
 
-Другие способы запуска (лаунчер в трее, автозапуск, ручное подключение), решение типичных проблем и удаление: [docs/INSTALL.ru.md](docs/INSTALL.ru.md).
+Другие способы запуска (лаунчер в трее, автозапуск, ручное подключение), решение типичных проблем и удаление: [docs/INSTALL.ru.md](PvZ-TBG-Mod-1.2.0-update/PvZ-TBG-Mod-1.2.0-update/docs/INSTALL.ru.md).
 
 ## Первые шаги
 
@@ -95,7 +95,7 @@
 <summary><b>Игра пишет «Unable to load Steam.dll»</b></summary>
 
 Это ошибка самой игры при втором экземпляре или запуске вне Steam. Закройте все `PlantsVsZombies.exe` и `PvZModLauncher.exe` (Диспетчер задач, значок в трее),
-запустите игру кнопкой «Играть» и не запускайте Steam и лаунчер с разными правами (оба обычным пользователем). См. [docs/INSTALL.ru.md](docs/INSTALL.ru.md).
+запустите игру кнопкой «Играть» и не запускайте Steam и лаунчер с разными правами (оба обычным пользователем). См. [docs/INSTALL.ru.md](PvZ-TBG-Mod-1.2.0-update/PvZ-TBG-Mod-1.2.0-update/docs/INSTALL.ru.md).
 </details>
 
 <details>
@@ -134,11 +134,11 @@
 
 **Бета.** Мод рассчитан на одну сборку игры (Steam 1.2.0.1096): метка версии в exe проверяется при подключении, а перед записью в код игры мод сверяет байты и отказывается от патча при несовпадении.
 Логика покрыта тестами на подделанной памяти игры (`python scripts/build.py test`), но не всё проверено на настоящей игре — подробности в разделе
-[«Что проверено»](docs/FEATURES.ru.md#что-проверено-а-что-нет). Нашли ошибку — заведите [issue](https://github.com/fantweek/pvz-tbg-mod/issues) (шаблон подскажет, что указать).
+[«Что проверено»](PvZ-TBG-Mod-1.2.0-update/PvZ-TBG-Mod-1.2.0-update/docs/FEATURES.ru.md#что-проверено-а-что-нет). Нашли ошибку — заведите [issue](https://github.com/fantweek/pvz-tbg-mod/issues) (шаблон подскажет, что указать).
 
-**Планы / нужна помощь:** расширенный экран 16:10 — для него нужны проверенные адреса геометрии поля в 1.2.0.1096 ([docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)); солнце с зомби «падающим шариком» вместо зачисления в банк.
+**Планы / нужна помощь:** расширенный экран 16:10 — для него нужны проверенные адреса геометрии поля в 1.2.0.1096 ([docs/ARCHITECTURE.md](PvZ-TBG-Mod-1.2.0-update/PvZ-TBG-Mod-1.2.0-update/docs/ARCHITECTURE.md)); солнце с зомби «падающим шариком» вместо зачисления в банк.
 
-История версий: [CHANGELOG.md](CHANGELOG.md).
+История версий: [CHANGELOG.md](PvZ-TBG-Mod-1.2.0-update/PvZ-TBG-Mod-1.2.0-update/CHANGELOG.md).
 
 ## Сборка из исходников
 
@@ -150,7 +150,7 @@ python scripts/build.py all    # тесты + сборка + архив в dist/
 ```
 
 Результат: `build/pvzmod.dll`, `build/PvZModLauncher.exe`, `dist/PvZ-TBG-Mod-<версия>.zip`. Выпуск новой версии: изменить `src/version.h`, дополнить `CHANGELOG.md`, поставить тег `vX.Y.Z` — GitHub Actions соберёт и опубликует релиз.
-Правила участия: [CONTRIBUTING.md](CONTRIBUTING.md).
+Правила участия: [CONTRIBUTING.md](PvZ-TBG-Mod-1.2.0-update/PvZ-TBG-Mod-1.2.0-update/CONTRIBUTING.md).
 
 ## Структура репозитория
 
@@ -167,5 +167,5 @@ assets/         иконка и баннер
 
 ## Лицензия
 
-[MIT](LICENSE). Сторонние компоненты: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) (Dear ImGui — MIT).
+[MIT](PvZ-TBG-Mod-1.2.0-update/PvZ-TBG-Mod-1.2.0-update/LICENSE). Сторонние компоненты: [THIRD_PARTY_NOTICES.md](PvZ-TBG-Mod-1.2.0-update/PvZ-TBG-Mod-1.2.0-update/THIRD_PARTY_NOTICES.md) (Dear ImGui — MIT).
 *Plants vs. Zombies* — торговая марка PopCap Games / Electronic Arts; проект с ними не связан.
